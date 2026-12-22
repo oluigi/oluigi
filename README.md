@@ -6,7 +6,6 @@ At work I run IT operations and build the internal tools and AI workflows that t
 
 ## What I'm building
 
-- **Emalhe**: online booking and WhatsApp service for small shops, starting with barbershops. A side business with friends.
 - **RDN Finanças**: a personal finance dashboard that reads bank accounts through Open Finance. There is a version for one person and one for several.
 - **RDN Karaokê**: turns a song into karaoke, separating the voice and syncing the lyrics.
 - **Civic gadget**: an offline speed-camera warning for my 1993 Honda Civic, in C. Still a prototype.
@@ -15,7 +14,6 @@ At work I run IT operations and build the internal tools and AI workflows that t
 ## How I work
 
 - I build with AI coding agents, mostly Claude Code.
-- Every change goes through a pull request that says why it was made and how it was checked.
 - New logic comes with tests.
 
 ## Tools
